@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "196258198667",
+    "project_id": "smpmuhammadiyah-11c23",
+    "storage_bucket": "smpmuhammadiyah-11c23.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196258198667:android:507b9b3cbefd57476c508e",
+        "android_client_info": {
+          "package_name": "com.mycompany.spemutu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNwsRdVPhvcSzlldQC1JydlIg9GH8Wk30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196258198667:android:a1298dbf9feb0e1b6c508e",
+        "android_client_info": {
+          "package_name": "com.mycompany.spemutuwalimur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNwsRdVPhvcSzlldQC1JydlIg9GH8Wk30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
